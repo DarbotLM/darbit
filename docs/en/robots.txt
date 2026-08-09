@@ -1,0 +1,14 @@
+User-agent: *
+Sitemap: https://darbotlm.github.io/darbit/sitemap.xml
+Sitemap: https://darbotlm.github.io/darbit/ar/sitemap.xml
+Sitemap: https://darbotlm.github.io/darbit/de/sitemap.xml
+Sitemap: https://darbotlm.github.io/darbit/es/sitemap.xml
+Sitemap: https://darbotlm.github.io/darbit/fr/sitemap.xml
+Sitemap: https://darbotlm.github.io/darbit/it/sitemap.xml
+Sitemap: https://darbotlm.github.io/darbit/ja/sitemap.xml
+Sitemap: https://darbotlm.github.io/darbit/ko/sitemap.xml
+Sitemap: https://darbotlm.github.io/darbit/pt/sitemap.xml
+Sitemap: https://darbotlm.github.io/darbit/ru/sitemap.xml
+Sitemap: https://darbotlm.github.io/darbit/tr/sitemap.xml
+Sitemap: https://darbotlm.github.io/darbit/vi/sitemap.xml
+Sitemap: https://darbotlm.github.io/darbit/zh/sitemap.xml
