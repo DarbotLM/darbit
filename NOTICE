@@ -1,0 +1,13 @@
+Darbit
+Copyright 2026 DarbotLM
+
+Darbit contains code derived from Ultralytics and remains subject to the GNU
+Affero General Public License version 3 or later. The root LICENSE file governs
+the combined Python distribution and inherited implementation.
+
+The independently authored Docusaurus website under website/ may be used under
+the Apache License 2.0 in LICENSES/Apache-2.0.txt. This additional permission
+does not relicense inherited AGPL-covered code or alter its obligations.
+
+Darbit stands for Detection Analysis Reasoning Bounded Interpolation
+Transformer.

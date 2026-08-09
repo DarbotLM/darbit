@@ -1,0 +1,10 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Darbit logo">
+  <rect x="4" y="4" width="192" height="192" rx="40" fill="#2563eb"/>
+  <rect x="40" y="40" width="60" height="60" rx="6" fill="none" stroke="#ffffff" stroke-width="8"/>
+  <circle cx="40" cy="40" r="6" fill="#ffffff"/>
+  <circle cx="100" cy="40" r="6" fill="#ffffff"/>
+  <circle cx="40" cy="100" r="6" fill="#ffffff"/>
+  <circle cx="100" cy="100" r="6" fill="#ffffff"/>
+  <path d="M112 62h32c15.464 0 28 12.536 28 28v20c0 15.464-12.536 28-28 28h-32V62z" fill="#ffffff"/>
+  <path d="M124 78h20c8.284 0 15 6.716 15 15v6c0 8.284-6.716 15-15 15h-20V78z" fill="#2563eb"/>
+</svg>

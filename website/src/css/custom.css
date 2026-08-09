@@ -1,0 +1,44 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* Darbit brand palette, overriding the default Infima variables. */
+:root {
+  --ifm-color-primary: #2563eb;
+  --ifm-color-primary-dark: #1d4fd1;
+  --ifm-color-primary-darker: #1b49c6;
+  --ifm-color-primary-darkest: #163ca3;
+  --ifm-color-primary-light: #3b74f0;
+  --ifm-color-primary-lighter: #4a80f2;
+  --ifm-color-primary-lightest: #749df6;
+  --ifm-code-font-size: 92%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+/* For readability concerns, you should choose a lighter palette in dark mode. */
+[data-theme='dark'] {
+  --ifm-color-primary: #5b8def;
+  --ifm-color-primary-dark: #3d78ec;
+  --ifm-color-primary-darker: #2c6dea;
+  --ifm-color-primary-darkest: #1751c2;
+  --ifm-color-primary-light: #79a2f2;
+  --ifm-color-primary-lighter: #8aaef4;
+  --ifm-color-primary-lightest: #b6cbf9;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+/* Responsive table wrapper: long comparison/reference tables in the docs
+   scroll horizontally on small screens instead of breaking layout. */
+.markdown table {
+  display: block;
+  overflow-x: auto;
+}
+
+@media screen and (min-width: 997px) {
+  .markdown table {
+    display: table;
+    overflow-x: visible;
+  }
+}

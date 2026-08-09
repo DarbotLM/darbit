@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+coverage.xml
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Builds
+build/
+dist/
+site/
+
+# JavaScript
+node_modules/
+website/build/
+website/.docusaurus/
+
+# Models and generated output
+*.pt
+*.onnx
+*.engine
+*_openvino_model/
+*_darbit_model/
+runs/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local Darbit state
+.darbit/

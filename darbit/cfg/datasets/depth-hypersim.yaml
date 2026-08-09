@@ -1,0 +1,22 @@
+# darbit AGPL-3.0 License - https://github.com/darbotlm/darbit/license
+
+# Hypersim dataset for monocular depth estimation — photorealistic synthetic indoor (ray-traced), dense depth up to ~10 m
+# Documentation: https://darbotlm.github.io/darbit/datasets/depth/hypersim
+# Example usage: yolo depth train data=depth-hypersim.yaml model=yolo26n-depth.pt
+# No autodownload — obtain the source data (see docs) and arrange it as below.
+# parent
+# ├── darbit
+# └── datasets
+#     └── depth-hypersim
+#         ├── images/{train,val}  # RGB images
+#         └── depth/{train,val}   # paired *.npy, float32 meters (images/ -> depth/)
+
+path: depth-hypersim # dataset root dir (relative to darbit settings 'datasets_dir')
+train: images/train # train images (relative to 'path') 68242 images
+val: images/val # val images (relative to 'path') 6377 images
+
+nc: 1
+names:
+  0: depth
+
+channels: 3
