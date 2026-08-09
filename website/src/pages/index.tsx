@@ -31,9 +31,9 @@ function HomepageHeader() {
           Detection Analysis Reasoning Bounded Interpolation Transformer
         </p>
         <p className={styles.heroTagline}>
-          Real-time object detection, segmentation, pose, and OCR-ready text
-          localization, plus training, export, and a local serving platform,
-          in one Python package and CLI.
+          Real-time object detection, segmentation, pose, and native OCR,
+          plus training, export, and a portable local platform, in one Python
+          package and CLI.
         </p>
         <div className={styles.buttons}>
           <Link className="button button--primary button--lg" to="/docs/overview">
@@ -138,7 +138,7 @@ export default function Home(): ReactNode {
   return (
     <Layout
       title="Darbit — Real-time Vision, OCR, and a Local Platform"
-      description="Darbit is a native, renamed and refactored YOLO-family computer vision package: object detection, segmentation, pose, depth, OCR-ready text localization, training, export, and a local darbit serve platform, in one Python package and CLI.">
+      description="Darbit is a native YOLO-family computer vision and OCR package with detection, segmentation, pose, depth, training, export, and a portable local platform.">
       <HomepageHeader />
       <main>
         <TaskStrip />

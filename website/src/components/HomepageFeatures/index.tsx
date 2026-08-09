@@ -25,13 +25,12 @@ const FeatureList: FeatureItem[] = [
     to: '/docs/vision-tasks',
   },
   {
-    title: 'OCR-Ready Localization',
+    title: 'Native OCR',
     accent: styles.accentTeal,
     description: (
       <>
-        Fine-tune detection or oriented bounding box models to localize text
-        lines and document regions, then hand cropped regions to any
-        recognition engine to complete an OCR pipeline.
+        Detect text regions with OpenCV and optionally recognize them with a
+        native PyTorch CRNN/BiLSTM/CTC model through one typed result API.
       </>
     ),
     to: '/docs/ocr',
