@@ -28,7 +28,7 @@ The project ships one Python package, equivalent `yolo` and `darbit` command-lin
 | [Installation](./installation.md) | Supported Python and PyTorch versions, pip/conda/Docker/source installs, and verifying your environment. |
 | [CLI](./cli.md) | The `TASK MODE ARGS` grammar shared by `yolo` and `darbit`, with worked examples for every mode. |
 | [Vision Tasks](./vision-tasks.md) | The seven supported tasks, what each one outputs, and when to choose it. |
-| [OCR](./ocr.md) | Using detection and OBB models for text-region localization, plus a recognition hand-off pattern for full OCR pipelines. |
+| [OCR](./ocr.md) | Native OpenCV text-region detection and optional PyTorch CRNN/CTC recognition. |
 | [Architecture](./architecture.md) | The engine/model/task layering that every family (YOLO, RT-DETR, SAM) is built from. |
 | [Local Platform](./local-platform.md) | Running `darbit serve` for portable local settings, events, webhooks, and model artifact storage. |
 | [API](./api.md) | The Python `Model` facade, `Results` objects, and configuration overrides. |
