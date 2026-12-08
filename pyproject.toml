@@ -19,7 +19,7 @@
 # For comprehensive documentation and usage instructions, visit: https://darbotlm.github.io/darbit/
 
 [build-system]
-requires = ["setuptools>=70.0.0,<=82.0.1", "wheel"]
+requires = ["setuptools>=78.1.1,<=82.0.1", "wheel"]
 build-backend = "setuptools.build_meta"
 
 # Project settings -----------------------------------------------------------------------------------------------------
@@ -55,12 +55,12 @@ dependencies = [
     "numpy>=2.2.0",
     "matplotlib>=3.10.0",
     "opencv-python>=4.10.0,!=4.13.0.90",
-    "pillow>=11.0.0",
+    "pillow>=13.0.0",
     "pyyaml>=6.0.2",
     "requests>=2.32.0",
-    "aiohttp>=3.14.0",
-    "torch>=2.9.0",
-    "torchvision>=0.24.0",
+    "aiohttp>=3.14.4",
+    "torch>=2.10.0",
+    "torchvision>=0.25.0",
     "psutil>=7.0.0",
     "polars>=1.0.0",
     "nvidia-ml-py>=13.0.0",
