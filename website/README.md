@@ -10,6 +10,9 @@ Source for the underlying `darbit` Python package lives at the repository root; 
 npm install
 ```
 
+The lockfile retains versions and integrity hashes without registry-specific download URLs, so installs use the configured npm registry.
+Security overrides keep `serialize-javascript`, `tinypool`, `uuid`, and `websocket-driver` on patched releases until upstream dependency ranges include them.
+
 ## Local development
 
 ```bash
@@ -32,7 +35,7 @@ npm run serve
 
 ## Deployment
 
-The site deploys automatically to GitHub Pages via the `.github/workflows/pages.yml` workflow on every push to `main` that touches `website/`. The workflow builds the site with `baseUrl: /darbit/` and publishes the `build` directory using the official GitHub Pages actions — no `docusaurus deploy` / SSH keys required.
+The `.github/workflows/pages.yml` workflow typechecks and builds website changes on pull requests and pushes to `main`. Deployment runs only on `main`, with Pages and OIDC write permissions restricted to the deploy job. The workflow builds the site with `baseUrl: /darbit/` and publishes the `build` directory using the official GitHub Pages actions — no `docusaurus deploy` / SSH keys required.
 
 To test the production build locally before pushing:
 
@@ -40,4 +43,3 @@ To test the production build locally before pushing:
 npm run build
 npm run serve
 ```
-
